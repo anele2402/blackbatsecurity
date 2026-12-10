@@ -1,0 +1,38 @@
+
+:root{--ink:#080d18;--navy:#111c2e;--blue:#0877ef;--blue-dark:#005ac8;--muted:#647084;--light:#f4f7fb;--line:#e3e9f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.top{background:#05080e;color:#dce6f4;font-size:13px;padding:7px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top a{color:white}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.05em;line-height:1.1}.brand img{width:47px;height:47px}.brand small{display:block;color:var(--blue);font-size:10px;letter-spacing:.2em;margin-top:4px}.links{display:flex;align-items:center;gap:28px;font-weight:700;font-size:14px}.links a:hover,.links .active{color:var(--blue)}.menu{display:none;border:0;background:none;font-size:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:7px;font-weight:800;font-size:14px;border:0;cursor:pointer;transition:.2s}.primary{background:var(--blue);color:white}.primary:hover{background:var(--blue-dark);transform:translateY(-2px)}.dark{background:var(--ink);color:#fff}.outline{border:1px solid #fff;color:#fff}
+.hero{min-height:600px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(5,10,19,.94),rgba(5,10,19,.72) 55%,rgba(5,10,19,.12)),url('security-vehicle.jpg') center/cover}.hero .content{padding:90px 0;max-width:690px}.eyebrow{color:#78baff;font-weight:900;font-size:12px;letter-spacing:.17em;text-transform:uppercase}h1,h2,h3{line-height:1.12;letter-spacing:-.03em;margin:0 0 16px}h1{font-size:clamp(44px,6vw,78px);font-weight:900}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:21px}.hero p{font-size:18px;color:#e0e8f2;max-width:620px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.proof{background:var(--blue);color:white}.proof .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px 0}.proof strong{font-size:22px;margin-right:8px}
+section.pad{padding:82px 0}.soft{background:var(--light)}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.photo img{width:100%;height:430px;object-fit:cover;border-radius:15px;box-shadow:0 18px 45px #0a1b3020}.intro{color:var(--muted);font-size:17px}.ticks{list-style:none;padding:0;margin:24px 0;display:grid;gap:10px}.ticks li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:12px}
+.head{max-width:720px;margin-bottom:38px}.head p,.muted{color:var(--muted)}.features{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.feature,.card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.feature{padding:22px}.feature b{display:block;margin:10px 0}.feature p,.card p{font-size:14px;color:var(--muted);margin:0}.symbol{display:grid;place-items:center;width:43px;height:43px;border-radius:10px;background:#e9f3ff;color:var(--blue);font-size:21px;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 38px #10233b18}.card img{height:185px;width:100%;object-fit:cover}.card .body{padding:20px}.more{display:inline-block;margin-top:13px;color:var(--blue);font-weight:800;font-size:14px}
+.cta{background:var(--ink);color:white;padding:62px 0}.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta p{color:#c8d2e0;margin:0}.cta h2{margin:8px 0}
+.pagehero{background:linear-gradient(90deg,rgba(5,10,19,.93),rgba(5,10,19,.65)),url('security-vehicle.jpg') center/cover;color:white;padding:78px 0}.pagehero p{max-width:700px;color:#e1e8f2;margin:0}.crumb{font-size:13px;color:#c8d3e2;margin-bottom:18px}
+.service{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line)}.service:nth-child(even) .servicepic{order:2}.servicepic img{height:280px;width:100%;object-fit:cover;border-radius:13px}.service p{color:var(--muted)}
+.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}.contactbox{background:var(--navy);color:white;border-radius:14px;padding:30px}.contactbox p{color:#c7d2e0}.detail{padding:15px 0;border-bottom:1px solid #ffffff22}.detail b{display:block;color:#80bdff;font-size:12px;text-transform:uppercase;letter-spacing:.1em}.formbox{padding:30px;border:1px solid var(--line);border-radius:14px;box-shadow:0 15px 40px #0a1b3010}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:14px;font-weight:700}.field input,.field select,.field textarea{border:1px solid #d5deea;border-radius:7px;padding:12px;font:inherit;width:100%}.field textarea{min-height:120px}.small{font-size:12px;color:var(--muted)}.map{background:var(--light);border:1px dashed #b8c6d8;border-radius:12px;text-align:center;padding:35px;color:var(--muted)}
+footer{background:#05080e;color:#dbe4f0;padding:52px 0 20px}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footgrid p,.footgrid a{color:#aebacc}.footgrid h3{font-size:16px;color:white}.footlinks{display:grid;gap:9px}.bottom{border-top:1px solid #263041;margin-top:30px;padding-top:17px;color:#8592a5;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.floatwa{position:fixed;right:20px;bottom:20px;width:59px;height:59px;background:#20c66b;color:white;border:3px solid white;border-radius:50%;display:grid;place-items:center;font-size:28px;z-index:30;box-shadow:0 7px 22px #0004}
+
+.map-container {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media(max-width:900px){.features{grid-template-columns:repeat(3,1fr)}.links{gap:16px}}
+@media(max-width:700px){.wrap{width:calc(100% - 32px)}.nav{height:70px}.menu{display:block}.links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:20px 24px 24px;box-shadow:0 15px 25px #0001;flex-direction:column;align-items:stretch}.links.open{display:flex}.links .btn{text-align:center}.hero{min-height:590px;background-position:59% center}.hero .content{padding:72px 0}.hero p{font-size:16px}.proof .wrap{grid-template-columns:1fr;gap:8px}.proof strong{font-size:19px}section.pad{padding:62px 0}.split,.contactgrid,.service{grid-template-columns:1fr;gap:26px}.service:nth-child(even) .servicepic{order:0}.photo img{height:320px}.features{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.cta .wrap{display:block}.cta .btn{margin-top:20px}.footgrid{grid-template-columns:1fr;gap:22px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.formbox,.contactbox{padding:22px}.servicepic img{height:225px}.pagehero{padding:62px 0}}
+@media(max-width:380px){.features{grid-template-columns:1fr}}
